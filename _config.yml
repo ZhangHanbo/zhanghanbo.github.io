@@ -5,7 +5,7 @@ title: Hanbo Zhang | Shanghai Innovation Institute
 description: >- # this means to ignore newlines until "baseurl:"
   Hanbo Zhang is an Assistant Professor at Shanghai Innovation Institute working on long-horizon mobile manipulation, robot foundation models, and uncertainty-aware perception and planning.
 baseurl: "" # the subpath of the site
-url: "https://zhanghanbo.github.io" # the base hostname & protocol for the site
+url: "https://zhanghanbo.com" # the base hostname & protocol for the site
 og_image: /assets/img/zhanghanbo.jpg
 
 footer:
